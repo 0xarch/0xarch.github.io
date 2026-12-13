@@ -45,7 +45,7 @@ categories: 随笔
 
 ![隐私收集](../asset/hm-pr.png)
 
-紧接着展示给笔者的是一份犹如[十个窗户](https://www.microsoft.com/zh-cn/software-download/windows10)一样的隐私大清单。这里值得表扬的是所有的选项都是默认关闭的。
+紧接着展示给笔者的是一份犹如[十一个窗户](https://www.microsoft.com/zh-cn/software-download/windows11)的[呕呕避役](https://learn.microsoft.com/en-us/windows-hardware/customize/desktop/customize-oobe)一样的隐私大清单。这里值得表扬的是所有的选项都是默认关闭的。
 
 笔者在观察了一下界面之后发现有一股溜溜梅味道正散发出来然后不小心接触了过敏原：
 
