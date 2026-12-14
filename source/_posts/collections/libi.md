@@ -61,12 +61,12 @@ A:
 笔者能想到的唯一一种在开发者语境下会触发攻击的方式就是这个A没有遵守提问的智慧。
 那么A那个图片里到底放了什么，还是说什么都没放呢？这里笔者使用OCR提取文字供读者更清楚的了解：
 
-`
+```
 eco@ubuntu -/Applications> ./ra20k.AppImage
 Could not create default EGL display: EGL_BAD_PARAMETER. Aborting... ^C:9
 eco@ubuntu -/Applications [SIGINT]> DISPLAY= ./ra20k.AppImage 
 thread 'main' (712604) panicked at /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tao-0.37.2/src/platform_impl/linux/event_loop. rs:219:53: Failed to initialize gtk backend:: BoolError { message: "Failed to initialize GTK", filename: "/usr/local/cargo/registry/src/index.crates.io-194 9cf8c6b5b557f/gtk-0.18.2/src/rt.rs", function: "gtk::rt::init", line: 141 } note: run with 'RDST_BACKTRACE=1' environment variable to display a backtrace 
-`
+```
 
 虽然这个OCR服务创造了不少文本错误但很显然这个图片本身，甚至不需要那个问题就完全可以告诉一个正经的，用过Linux的，写过代码的，知道自己在用技术栈的开发者问题是“为什么这个软件还在用X11“。显然这个A确实是一个正经的、用过Linux的开发者或者起码是个用户，因为他用可能1普朗克时间的思考就猜出这个项目是一个他妈的浏览器套壳项目使用GTK后端，于是使用`GDK_BACKEND`验证并立刻得到结果。
 
