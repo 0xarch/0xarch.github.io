@@ -9,7 +9,7 @@ categories: 随笔
 
 <!--more-->
 
-MFFS FURRY OS，即MoFanFun's Furry OS，或者Mother Fuck Fuck SOS Furry OS自称是一个为低配机器重新设计的 Furry 桌面系统。
+[MFFS FURRY OS](https://www.mffsos.top/furry-os.php)，即MoFanFun's Furry OS，或者Mother Fuck Fuck SOS Furry OS自称是一个为低配机器重新设计的 Furry 桌面系统。
 
 > 基于 Winux（wUbuntu）定制，从内核调度到界面动效都按「能跑得动」来取舍。界面是液态玻璃质感的，系统是长期维护的，兼容性是强行做出来的。
 
