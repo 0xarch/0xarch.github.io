@@ -34,7 +34,7 @@ Nebulae 移除了 API 支持。依赖 Nebula API 的模组可能不会正常工�
 
 若你加入了上文项目中提到的QQ群，那么以下文件都可以在 QQ 群文件中找到。
 
-1. 适用于戴森球计划的 BepInEx 归档包。你可以在 r2modman 上下载。
+1. 适用于戴森球计划的 BepInEx 归档包。你可以在 [ThunderStore](https://thunderstore.io/c/dyson-sphere-program/p/xiaoye97/BepInEx/) 上下载。
 2. Nebulae 发行包，可以从 [此 GitHub Releases](https://github.com/Linwendong83/Nebulae/releases) 下载修改版(推荐)。
 
 ### 解压文件
@@ -214,6 +214,8 @@ $env:NEBULAE_SHIELD_BACKEND = "cpu"
 
 ### 准备
 
+从 r2modman 安装 BepInEx。
+
 下载 Nebulae 发行包，可以从 [此 GitHub Releases](https://github.com/Linwendong83/Nebulae/releases) 下载。
 
 #### 解压
@@ -283,3 +285,6 @@ Nebulae 的默认联机端口为 `8469`
 
 检查原生 DLL、着色器资源与日志；可显式设置 `NEBULAE_SHIELD_BACKEND=cpu`。
 
+### 隧道无法建立/端口已占用
+
+检查是否有另一个隧道在监听同一端口。
