@@ -69,11 +69,11 @@ Nebulae_xxxx
 
 <div style="display: flex; gap: .5rem; flex-wrap: wrap">
 
-![点击管理按钮](./都市天际线/cream_api/1.png)
+![点击管理按钮](./nebulae/1.png)
 
-![选择“管理”条目](./都市天际线/cream_api/2.png)
+![选择“管理”条目](./nebulae/2.png)
 
-![选择“浏览本地文件”](./都市天际线/cream_api/3.png)
+![选择“浏览本地文件”](./nebulae/3.png)
 
 </div>
 
