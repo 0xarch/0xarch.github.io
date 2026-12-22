@@ -136,9 +136,13 @@ Nebulae
 或选择 **载入游戏 / Load Game** 使用已有存档。
 房间使用配置中的 `HostPort`，默认为 `8469`；密码通过 `ServerPassword` 设置。
 
+### 网络联通
+
 局域网玩家连接主机的局域网地址；公网玩家连接能够访问主机的公网地址或域名。
 公网直连需要让所选 **TCP 端口**能够到达主机，涉及路由器时配置相应端口转发。
 可选的 UPnP / NAT-PMP 自动映射默认关闭，需要路由器支持并启用。
+
+使用 SakuraFrp 进行内网穿透请参考 <https://doc.natfrp.com/game/dysonsphere.html#setup-tunnel> 。
 
 ### 客户端加入
 
