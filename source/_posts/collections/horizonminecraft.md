@@ -6,6 +6,7 @@ tags:
   - 代码拆解
 categories: 随笔
 cover: ../asset/hm-et.png
+license: CC-BY-NC-SA-4.0
 ---
 发掘被[我的手艺](https://minecraft.net)中文社区的小股势力吹捧的超级铁锈重写手艺的优点。
 
