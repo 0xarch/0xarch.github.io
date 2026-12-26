@@ -6,6 +6,7 @@ categories:
   - 技术
 tags:
   - 代码拆解
+cover: ./assets/hyc.svg
 ---
 观赏网页红警。
 

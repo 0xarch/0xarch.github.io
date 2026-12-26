@@ -5,6 +5,7 @@ tags:
   - 精品狗屎
   - 代码拆解
 categories: 随笔
+cover: ../asset/hm-et.png
 ---
 发掘被[我的手艺](https://minecraft.net)中文社区的小股势力吹捧的超级铁锈重写手艺的优点。
 
@@ -12,7 +13,7 @@ categories: 随笔
 
 这篇文章起源于笔者在[胞淋巴瘤](https://bilibili.com)上检索[铁锈](https://rust-lang.org)入门教程时突然被[一个毫无关系的视频](https://www.bilibili.com/video/BV1Nrs363EsU)攻击了视锥细胞：
 
-![起源](../asset/myzz.png)
+![起源](./assets/myzz.png)
 
 于是秉持着可能找到精品大果的思想笔者打开了这个视频的简介里列出的[网站](https://playhorizon.dev/)。
 为了防止笔者无意间被小股势力的错误宣传拉高期望，现在暂时关闭视频。

@@ -4,6 +4,7 @@ date: "2026-12-20"
 tags:
   - 精品狗屎
 categories: 随笔
+cover: ../asset/mffsboot.png
 ---
 我要用妈妈操操急救多毛系统！
 

@@ -6,7 +6,6 @@ tags:
 category:
   - 游戏
 createTime: 2025/08/02 12:10:14
-permalink: /article/x3yv9mms/
 ---
 
 本教程教你如何跳过恼人的 Paradox Launcher。

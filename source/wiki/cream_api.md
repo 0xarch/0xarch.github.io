@@ -7,7 +7,6 @@ category:
   - 游戏
 star: true
 createTime: 2025/08/02 12:10:14
-permalink: /article/y1s79rrc/
 ---
 本文主要介绍如何自定义都市天际线的 CreamAPI 补丁来自定义 DLC.
 <!-- more -->

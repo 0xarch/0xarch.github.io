@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="100%" height="100%">
+  <defs>
+    <!-- 铁喙金属渐变 -->
+    <linearGradient id="ironBeak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="40%" stop-color="#A0AEC0"/>
+      <stop offset="100%" stop-color="#4A5568"/>
+    </linearGradient>
+    
+    <!-- 纸箱阴影渐变 -->
+    <linearGradient id="boxGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2A76F"/>
+      <stop offset="100%" stop-color="#C88A4A"/>
+    </linearGradient>
+    
+    <!-- 地板阴影渐变 -->
+    <linearGradient id="floorShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BCCCDC" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#BCCCDC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1600" height="900" fill="#F0F4F8"/>
+  
+  <!-- 背景货架（仓库/商店氛围） -->
+  <g opacity="0.4">
+    <!-- 左侧货架 -->
+    <rect x="80" y="200" width="180" height="450" fill="#CBD5E1" rx="10"/>
+    <rect x="100" y="220" width="140" height="130" fill="#94A3B8" rx="5"/>
+    <rect x="100" y="370" width="140" height="130" fill="#94A3B8" rx="5"/>
+    <rect x="100" y="520" width="140" height="130" fill="#94A3B8" rx="5"/>
+    <!-- 右侧货架 -->
+    <rect x="1340" y="150" width="200" height="500" fill="#CBD5E1" rx="10"/>
+    <rect x="1360" y="170" width="160" height="140" fill="#94A3B8" rx="5"/>
+    <rect x="1360" y="330" width="160" height="140" fill="#94A3B8" rx="5"/>
+    <rect x="1360" y="490" width="160" height="140" fill="#94A3B8" rx="5"/>
+  </g>
+
+  <!-- 地板 -->
+  <rect y="650" width="1600" height="250" fill="#D9E2EC"/>
+  <line x1="0" y1="650" x2="1600" y2="650" stroke="#BCCCDC" stroke-width="6"/>
+
+  <!-- 阴影层 -->
+  <g>
+    <!-- 受害者老鼠的阴影 -->
+    <ellipse cx="200" cy="700" rx="70" ry="15" fill="url(#floorShadow)"/>
+    <!-- 左侧空箱子的阴影 -->
+    <ellipse cx="400" cy="800" rx="110" ry="20" fill="url(#floorShadow)"/>
+    <!-- 鸭子阴影 -->
+    <ellipse cx="750" cy="810" rx="180" ry="25" fill="url(#floorShadow)"/>
+    <!-- 右侧打包好的箱子的阴影 -->
+    <ellipse cx="1210" cy="810" rx="130" ry="25" fill="url(#floorShadow)"/>
+  </g>
+
+  <!-- ================= 左侧：受害者区域 ================= -->
+  <g id="victim">
+    <!-- 震惊的老鼠 -->
+    <ellipse cx="200" cy="600" rx="60" ry="70" fill="#4A5568"/>
+    <ellipse cx="200" cy="620" rx="40" ry="45" fill="#718096"/>
+    <circle cx="200" cy="530" r="45" fill="#4A5568"/>
+    
+    <!-- 耳朵 -->
+    <circle cx="165" cy="500" r="25" fill="#4A5568"/>
+    <circle cx="235" cy="500" r="25" fill="#4A5568"/>
+    <circle cx="165" cy="500" r="15" fill="#A0AEC0"/>
+    <circle cx="235" cy="500" r="15" fill="#A0AEC0"/>
+    
+    <!-- 震惊的眼睛 -->
+    <circle cx="180" cy="520" r="12" fill="#FFF"/>
+    <circle cx="220" cy="520" r="12" fill="#FFF"/>
+    <circle cx="180" cy="520" r="5" fill="#000"/>
+    <circle cx="220" cy="520" r="5" fill="#000"/>
+    
+    <!-- 张开的嘴巴 -->
+    <ellipse cx="200" cy="550" rx="12" ry="18" fill="#E53E3E"/>
+    <path d="M 188 540 Q 200 530 212 540" fill="none" stroke="#4A5568" stroke-width="3"/>
+    
+    <!-- 伸出的手臂 -->
+    <path d="M 240 600 Q 280 620 300 640" fill="none" stroke="#4A5568" stroke-width="12" stroke-linecap="round"/>
+    
+    <!-- 汗滴 -->
+    <path d="M 150 520 Q 150 540 160 540 Q 170 540 170 520 Q 160 500 150 520 Z" fill="#63B3ED"/>
+    
+    <!-- 问号感叹号 -->
+    <text x="100" y="450" font-family="system-ui, sans-serif" font-weight="900" font-size="64" fill="#E53E3E">?!</text>
+
+    <!-- 受害者的空箱子 -->
+    <g id="victim-box">
+      <!-- 箱子主体 -->
+      <rect x="300" y="650" width="200" height="150" fill="url(#boxGrad)" stroke="#C88A4A" stroke-width="4"/>
+      <!-- 打开的盖子 -->
+      <path d="M 300 650 L 220 580 L 400 580 L 500 650 Z" fill="#F6AD55" stroke="#C88A4A" stroke-width="4"/>
+      <!-- 箱子内部（空空如也） -->
+      <rect x="310" y="660" width="180" height="60" fill="#7B341E"/>
+      <!-- 空展示架 -->
+      <rect x="340" y="700" width="100" height="20" fill="#4A5568" rx="5"/>
+      <path d="M 350 700 L 350 690 M 430 700 L 430 690" stroke="#4A5568" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- ================= 中间：鸭子主体 ================= -->
+  <g id="duck">
+    <!-- 腿 -->
+    <rect x="700" y="700" width="22" height="100" fill="#DD6B20"/>
+    <path d="M 690 800 L 730 800 L 710 830 Z" fill="#DD6B20"/>
+    <rect x="780" y="700" width="22" height="100" fill="#DD6B20"/>
+    <path d="M 770 800 L 810 800 L 790 830 Z" fill="#DD6B20"/>
+
+    <!-- 身体 -->
+    <ellipse cx="750" cy="550" rx="150" ry="180" fill="#F6E05E" stroke="#D69E2E" stroke-width="6"/>
+    <!-- 肚子（偏右，表现身体面向右侧） -->
+    <ellipse cx="780" cy="580" rx="110" ry="140" fill="#FEFCBF"/>
+
+    <!-- 脖子 -->
+    <path d="M 680 420 C 680 300, 710 250, 780 250 C 840 250, 870 300, 850 420 Z" fill="#F6E05E" stroke="#D69E2E" stroke-width="6"/>
+
+    <!-- 头部 -->
+    <ellipse cx="780" cy="280" rx="80" ry="90" fill="#F6E05E" stroke="#D69E2E" stroke-width="6"/>
+
+    <!-- 头顶羽冠 -->
+    <path d="M 730 200 Q 750 150 770 190 Q 790 140 810 190 Q 830 160 840 200 Z" fill="#F6E05E" stroke="#D69E2E" stroke-width="4"/>
+
+    <!-- 铁喙（上） -->
+    <path d="M 840 260 Q 960 240 990 280 Q 920 300 840 290 Z" fill="url(#ironBeak)" stroke="#4A5568" stroke-width="6"/>
+    <!-- 铁喙（下） -->
+    <path d="M 840 290 Q 910 310 970 320 Q 900 340 840 320 Z" fill="#718096" stroke="#4A5568" stroke-width="6"/>
+    
+    <!-- 铁喙铆钉 -->
+    <circle cx="870" cy="275" r="6" fill="#E2E8F0" stroke="#4A5568" stroke-width="2"/>
+    <circle cx="910" cy="275" r="6" fill="#E2E8F0" stroke="#4A5568" stroke-width="2"/>
+    <circle cx="950" cy="278" r="6" fill="#E2E8F0" stroke="#4A5568" stroke-width="2"/>
+    
+    <!-- 铁喙高光 -->
+    <path d="M 850 265 Q 900 255 950 270" fill="none" stroke="#FFF" stroke-width="4" opacity="0.7" stroke-linecap="round"/>
+    
+    <!-- 铁喙闪烁效果（强调铁/硬） -->
+    <path d="M 995 260 L 1005 270 L 1015 260 L 1005 250 Z" fill="#FFF" opacity="0.9"/>
+    <path d="M 985 290 L 995 300 L 1005 290 L 995 280 Z" fill="#FFF" opacity="0.9"/>
+
+    <!-- 眼睛（厚脸皮、半闭、得意） -->
+    <ellipse cx="810" cy="260" rx="20" ry="25" fill="#FFF"/>
+    <circle cx="820" cy="265" r="10" fill="#1A202C"/>
+    <!-- 半闭的眼皮 -->
+    <path d="M 790 250 Q 810 240 830 250 Q 810 260 790 250 Z" fill="#F6E05E" stroke="#D69E2E" stroke-width="3"/>
+    <!-- 得意眉毛 -->
+    <path d="M 790 230 Q 810 220 830 230" fill="none" stroke="#B7791F" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- 左翅（向后伸去偷东西） -->
+    <g id="stealing-wing">
+      <path d="M 650 520 C 580 560, 500 600, 450 650 C 480 630, 540 600, 650 560 Z" fill="#F6E05E" stroke="#D69E2E" stroke-width="4"/>
+      <!-- 抓着的金杯（赃物） -->
+      <g id="stolen-item">
+        <!-- 杯体 -->
+        <path d="M 420 660 L 460 660 L 450 700 L 430 700 Z" fill="#D69E2E" stroke="#B7791F" stroke-width="3"/>
+        <!-- 杯口 -->
+        <path d="M 410 640 L 470 640 L 460 660 L 420 660 Z" fill="#F6E05E" stroke="#B7791F" stroke-width="3"/>
+        <!-- 把手 -->
+        <path d="M 410 645 Q 390 655 410 665" fill="none" stroke="#D69E2E" stroke-width="5"/>
+        <!-- 闪光 -->
+        <path d="M 430 620 L 435 630 L 445 625 L 435 635 Z" fill="#FFF"/>
+        <path d="M 450 610 L 455 620 L 465 615 L 455 625 Z" fill="#FFF"/>
+      </g>
+      <!-- 运动线（刚拿出来的动感） -->
+      <path d="M 350 680 L 380 680" stroke="#FFF" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+      <path d="M 340 660 L 370 670" stroke="#FFF" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    </g>
+
+    <!-- 右翅（向前伸去打包） -->
+    <g id="packing-wing">
+      <path d="M 850 520 C 920 560, 1000 580, 1050 600 C 1020 610, 950 590, 850 560 Z" fill="#F6E05E" stroke="#D69E2E" stroke-width="4"/>
+      <!-- 胶带卷 -->
+      <circle cx="1060" cy="590" r="30" fill="#F6E05E" stroke="#B7791F" stroke-width="6"/>
+      <circle cx="1060" cy="590" r="10" fill="#E2E8F0" stroke="#B7791F" stroke-width="2"/>
+      <!-- 拉出的胶带 -->
+      <path d="M 1060 620 Q 1120 650 1150 680" fill="none" stroke="#F6E05E" stroke-width="15" opacity="0.8"/>
+      <path d="M 1060 620 Q 1120 650 1150 680" fill="none" stroke="#B7791F" stroke-width="2" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- ================= 右侧：鸭子的“战利品” ================= -->
+  <g id="duck-box">
+    <!-- 箱子主体 -->
+    <rect x="1100" y="650" width="220" height="160" fill="url(#boxGrad)" stroke="#C88A4A" stroke-width="4"/>
+    <!-- 封好的盖子 -->
+    <rect x="1090" y="630" width="240" height="30" fill="#F6AD55" stroke="#C88A4A" stroke-width="4" rx="5"/>
+    <!-- 胶带（纵向封口） -->
+    <rect x="1190" y="630" width="40" height="180" fill="#F6E05E" opacity="0.8"/>
+    
+    <!-- 标签 -->
+    <rect x="1120" y="680" width="180" height="90" rx="10" fill="#FFF" stroke="#4A5568" stroke-width="4"/>
+    <!-- 标签文字：我的！ -->
+    <text x="1210" y="740" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="42" fill="#E53E3E" text-anchor="middle">我的！</text>
+  </g>
+
+  <!-- ================= 对话气泡（厚脸皮发言） ================= -->
+  <g id="speech-bubble">
+    <path d="M 850 100 Q 850 40 950 40 Q 1050 40 1050 100 Q 1050 160 950 160 Q 900 160 870 190 Q 880 150 850 150 Z" fill="#FFF" stroke="#4A5568" stroke-width="4"/>
+    <text x="950" y="115" font-family="system-ui, -apple-system, sans-serif" font-weight="bold" font-size="26" fill="#E53E3E" text-anchor="middle">这是我的！</text>
+  </g>
+
+</svg>
