@@ -5,6 +5,7 @@ tags:
   - 精品狗屎
 categories: 随笔
 author: 0xarch
+license: CC-BY-NC-SA-4.0
 ---
 抽象之极品，无人之 KAMUCL 。
 

@@ -5,6 +5,7 @@ language: zh-CN
 baseurl: /
 theme:
   explo:
+    license: "UNLICENSED"
     trusted: true
     appearance:
       scheme: vibrant
@@ -39,9 +40,11 @@ plugins:
     option:
       index_hidden: false
   search: {}
+  # license: {}
   # seo: https://github.com/Ngwgers/Ngwg-ext-seo
   files:
     option:
+      progressive_image: true
       chunk_size: 1600
       segment_threshold: 4500
   feature:
