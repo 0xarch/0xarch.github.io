@@ -12,11 +12,6 @@
       "commit": "85049b07b31e9d3a699746f246af13ad8cbc653d",
       "version": "0.1.0"
     },
-    "license": {
-      "url": "https://github.com/Ngwgers/Ngwg-ext-license.git",
-      "commit": "ff1e330781b89568b954499763b9933fb1813385",
-      "version": "0.1.0"
-    },
     "files": {
       "url": "https://github.com/Ngwgers/Ngwg-files",
       "commit": "e4bbd9c063313aad5cb276c22cf701db3ceba86f",
@@ -31,7 +26,7 @@
   "themes": {
     "explo": {
       "url": "https://github.com/0xarch/explo",
-      "commit": "d284c858e04f635649e46681f06cc9d7510af42e",
+      "commit": "d3825c96e6881800ae7fdb5779adf66a25aa6bbe",
       "version": "0.4.0"
     }
   }
