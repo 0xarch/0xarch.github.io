@@ -2,31 +2,31 @@
   "lockVersion": 1,
   "coreVersion": "0.3.0",
   "plugins": {
-    "files": {
-      "url": "https://github.com/Ngwgers/Ngwg-files",
-      "commit": "0a8bedb273100fa8956c4a4bebf6efbeff1a2d7d",
-      "version": "0.3.0"
-    },
-    "feature": {
-      "url": "https://github.com/Ngwgers/Ngwg-feature",
-      "commit": "8711505c93807e968a9f734fcfca1bf529a65c6d",
-      "version": "0.3.0"
-    },
     "seo": {
       "url": "https://github.com/Ngwgers/Ngwg-ext-seo.git",
-      "commit": "f009e1560a1bfb98f5b085a666f0c2134bfb7b25",
+      "commit": "bb6b65931215fdfca67eaba50eb732fa2e480eb2",
       "version": "0.3.0"
     },
     "search": {
       "url": "https://github.com/Ngwgers/Ngwg-ext-search.git",
       "commit": "85049b07b31e9d3a699746f246af13ad8cbc653d",
       "version": "0.1.0"
+    },
+    "files": {
+      "url": "https://github.com/Ngwgers/Ngwg-files",
+      "commit": "f3a4ccf9270ed0acc1eafe757678e972df62afbf",
+      "version": "0.3.0"
+    },
+    "feature": {
+      "url": "https://github.com/Ngwgers/Ngwg-feature",
+      "commit": "8711505c93807e968a9f734fcfca1bf529a65c6d",
+      "version": "0.3.0"
     }
   },
   "themes": {
     "explo": {
       "url": "https://github.com/0xarch/explo",
-      "commit": "7bc916c61acf6c5daaf5116bb52ac9165673ceca",
+      "commit": "5b7ad0d4902e117aad5360c222e025a7373ffe76",
       "version": "0.4.0"
     }
   }

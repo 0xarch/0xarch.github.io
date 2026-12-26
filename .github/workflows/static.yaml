@@ -61,7 +61,7 @@ jobs:
 
       - name: Build site
         run: |
-          fish "$RUNNER_TEMP/ngwg-cli/bin/ngwg.fish" update
+          fish "$RUNNER_TEMP/ngwg-cli/bin/ngwg.fish" install
           fish "$RUNNER_TEMP/ngwg-cli/bin/ngwg.fish" build
 
       - name: Upload artifact
