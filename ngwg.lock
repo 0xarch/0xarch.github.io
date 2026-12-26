@@ -26,7 +26,7 @@
   "themes": {
     "explo": {
       "url": "https://github.com/0xarch/explo",
-      "commit": "5b7ad0d4902e117aad5360c222e025a7373ffe76",
+      "commit": "20dff34e997e98cc1e9164f9e83e65a551abd8d9",
       "version": "0.4.0"
     }
   }
