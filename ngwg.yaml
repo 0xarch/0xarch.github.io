@@ -58,7 +58,7 @@ plugins:
     option:
       index_hidden: false
   search: {}
-  # license: {}
+  license: {}
   # seo: https://github.com/Ngwgers/Ngwg-ext-seo
   files:
     option:
