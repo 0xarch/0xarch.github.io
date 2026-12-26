@@ -14,7 +14,7 @@
     },
     "files": {
       "url": "https://github.com/Ngwgers/Ngwg-files",
-      "commit": "f3a4ccf9270ed0acc1eafe757678e972df62afbf",
+      "commit": "9c0c390fad1b3eba4fb0bd883407aa89e87cb1ea",
       "version": "0.3.0"
     },
     "feature": {
@@ -26,7 +26,7 @@
   "themes": {
     "explo": {
       "url": "https://github.com/0xarch/explo",
-      "commit": "20dff34e997e98cc1e9164f9e83e65a551abd8d9",
+      "commit": "468c6c296be3930ac875fa85894d87fc0d39d9ed",
       "version": "0.4.0"
     }
   }
