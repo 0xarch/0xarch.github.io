@@ -1,0 +1,41 @@
+version: 1
+adapter: ngwg-explo
+
+collections:
+  updates:
+    identify:
+      timeline_layout: updates
+      exclude_docs: true
+    create:
+      directory: updates
+      filename: "{date}-{slug}.md"
+      fields:
+        required: [title, date]
+        optional: [pinned, hidden, draft, publish_at]
+        defaults:
+          date: today
+          draft: false
+      attachments: "_assets/updates/{slug}"
+
+  posts:
+    identify:
+      source_prefix: _posts
+    create:
+      directory: _posts
+      filename: "{date}-{slug}.md"
+      fields:
+        required: [title, date]
+        optional: [description, categories, tags, cover, pinned, hidden, draft, publish_at]
+        defaults:
+          date: today
+          draft: true
+      attachments: "_assets/posts/{slug}"
+
+capture:
+  default_collection: updates
+
+git:
+  remote: origin
+  primary_branch: master
+  branch_per_document: true
+  on_explicit_save: integrate_and_push

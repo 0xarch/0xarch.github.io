@@ -5,6 +5,7 @@ language: zh-CN
 baseurl: /
 theme:
   explo:
+    per_page: 10
     license: "UNLICENSED"
     trusted: true
     appearance:
@@ -65,6 +66,9 @@ plugins:
       progressive_image: true
       chunk_size: 1600
       segment_threshold: 4500
+      detect:
+        update_from_mtime: true
+        update_from_git: true
   feature:
     option:
       copy_files:
