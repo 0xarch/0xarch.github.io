@@ -116,13 +116,15 @@ license: CC-BY-NC-SA-4.0
 
 ![Cargo 大清洗](../asset/hm-cargo.png)
 
-这些人得先确保他有至少50G控件来存放铁锈的[货舱](https://doc.rust-lang.org/cargo/)垃圾。
+这些人得先确保他有至少50G空间来存放铁锈的[货舱](https://doc.rust-lang.org/cargo/)垃圾。
 
 ## 结论
 
 首先水平线并不是全面优于我的手艺或者全面差于我的手艺。
 
-如果你基本上不玩模组，或者你订阅了[最大克劳德](https://claude.com/pricing)或者[狗屁通专家](https://chatgpt.com/codex/pricing)可以让大语言模型给你移植所有模组，那这个水平线不失为一个比较好的我的手艺替代品。
+如果你基本上不玩模组，或者你订阅了~~[最大克劳德](https://claude.com/pricing)或者~~[狗屁通专家](https://chatgpt.com/codex/pricing)可以让大语言模型给你移植所有模组，那这个水平线不失为一个比较好的我的手艺替代品。
+
+更新：如果你订阅了[最大克劳德](https://claude.com/pricing)那么要小心在移植模组之前你的网络地址、BIOS ID、Defender、BitLocker、开放端口、代理、姓名和你敲打键盘移动鼠标的数据被自动定时打包赠送给[安特罗匹克](https://anthropic.com)。笔者建议任何中华人民共和国公民不要通过任何方式使用安特罗匹克的任何产品。
 
 相对的，如果你没有那么多性能要求，或者你没收什么宣传费，那至少现在你完全没必要去用水平线。我的手艺完全可以满足你的手艺需求。
 
