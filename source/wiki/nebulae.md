@@ -6,7 +6,7 @@ tags:
 categories:
   - "游戏"
 ---
-本文简要说明如何在戴森球计划上安装 Nebulae。 [此项目](https://github.com/Linwendong83/Nebulae) 修复了较多问题并且更适合简体中文玩家游玩。
+本文简要说明如何在戴森球计划上安装 Nebulae。[Nebulae](https://github.com/Linwendong83/Nebulae) 修复了较多问题并且更适合简体中文玩家游玩。
 
 Windows 和 Linux 均可以参考本教程。 macOS 未经测试。
 
@@ -24,9 +24,13 @@ Nebulae 移除了 API 支持。依赖 Nebula API 的模组可能不会正常工�
 注意：帮助是完全免费的，其基于社区同好的高尚品德。不要将获得免费的帮助视为理所应当的权利。
 !!!
 
+!!! note 获取懒人包
+[加入 QQ 群聊【戴森球计划联机交流群】](https://qm.qq.com/q/ZGkke3fTG0) 获取解压即用的归档包，这包含预安装的 BepInEx 和 Nebulae 。（不适用于 r2modman 管理的戴森球计划模组实例）。
+!!!
+
 首先，你需要有一个 Steam 正版的戴森球计划。
 
-如果你使用 r2modman 来管理模组，请优先阅读 [r2modman](#特殊-r2modman) 节。
+如果你使用 r2modman 来管理模组，请阅读 [r2modman](#特殊-r2modman) 节。
 
 ### 下载文件
 
@@ -214,7 +218,11 @@ $env:NEBULAE_SHIELD_BACKEND = "cpu"
 
 ## 特殊：r2modman
 
-本章节仅适用于使用 r2modman 管理模组的用户，其他用户在完成 [安装](#安装) 后无需阅读本节。r2modman 用户需优先阅读本节进行准备工作。
+本章节仅适用于使用 r2modman 管理模组的用户，其他用户在完成 [安装](#安装) 后无需阅读本节。
+
+<span style="font-size: 150%; font-weight: 700">Nebulae 已经在雷电商店上架。在 r2modman 中搜索 Nebulae 即可便捷安装。</span>
+
+以下是手动安装 Nebulae 至 r2modman 管理的实例的教程。这适用于非官方的 Nebulae 发行。常规游玩无需手动安装。
 
 ### 准备
 
